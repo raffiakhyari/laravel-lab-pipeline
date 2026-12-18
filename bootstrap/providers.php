@@ -3,7 +3,15 @@
 use App\Providers\AppServiceProvider;
 use App\Providers\TelescopeServiceProvider;
 
-return [
+$providers = [
     AppServiceProvider::class,
-    TelescopeServiceProvider::class,
 ];
+
+// Register Telescope only when its package is installed.
+// Production image uses Composer --no-dev.
+if (class_exists(\Laravel\Telescope\TelescopeApplicationServiceProvider::class)) {
+    $providers[] = TelescopeServiceProvider::class;
+}
+
+return $providers;
+
