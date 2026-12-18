@@ -16,7 +16,7 @@ Route::get('/health', function () {
             'status' => 'ok',
             'database' => 'connected',
         ]);
-    } catch (\Throwable $exception) {
+    } catch (Throwable $exception) {
         return response()->json([
             'status' => 'error',
             'database' => 'disconnected',
