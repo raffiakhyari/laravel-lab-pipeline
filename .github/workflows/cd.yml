@@ -56,9 +56,7 @@ jobs:
 
           printf '%s\n' "$EC2_SSH_KEY" > ~/.ssh/ec2.pem
           chmod 600 ~/.ssh/ec2.pem
-
-          ssh-keyscan -H "$EC2_HOST" >> ~/.ssh/known_hosts
-
+          
       - name: Deploy application
         env:
           EC2_HOST: 54.252.242.3
