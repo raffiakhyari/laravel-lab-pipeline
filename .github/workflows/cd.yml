@@ -49,7 +49,7 @@ jobs:
       - name: Configure SSH
         env:
           EC2_SSH_KEY: ${{ secrets.EC2_SSH_KEY }}
-          EC2_HOST: 3.107.6.170
+          EC2_HOST: 54.252.242.3
         run: |
           mkdir -p ~/.ssh
           chmod 700 ~/.ssh
