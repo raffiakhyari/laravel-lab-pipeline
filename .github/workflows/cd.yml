@@ -61,7 +61,7 @@ jobs:
 
       - name: Deploy application
         env:
-          EC2_HOST: 3.107.6.170
+          EC2_HOST: 54.252.242.3
           EC2_USER: ubuntu
           IMAGE_TAG: ${{ steps.deploy.outputs.image_tag }}
           DEPLOY_DIR: ${{ steps.deploy.outputs.directory }}
